@@ -1,6 +1,6 @@
-# Java Pure Plot
+# OOP Java Plot
 
-Projekt zespołowy do rysowania wykresów w języku Java (Swing/AWT). Głównym założeniem jest pełna niezależność od zewnętrznego kodu - aplikacja korzysta wyłącznie z biblioteki standardowej Javy.
+Projekt zespołowy do rysowania wykresów w języku Java (Swing).
 
 ## Struktura projektu
 
